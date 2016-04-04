@@ -22,7 +22,7 @@ UncertaintyWrapper uses [AlgoPy](https://pypi.python.org/pypi/algopy) a Python A
 
 ### Numdifftools
 
-UncertaintyWrapper attempts to use AlgoPy to automatically calculate derivatives. If the underlying function can't be overloaded, for example if it is a C/C++ or FORTRAN library, then UncertaintyWrapper falls back on [numerical differentiation](https://en.wikipedia.org/wiki/Numerical_differentiation) 
+UncertaintyWrapper attempts to use AlgoPy to automatically calculate derivatives. If the underlying function can't be overloaded, for example if it is a C/C++ or FORTRAN library, then UncertaintyWrapper falls back on [numerical differentiation](https://en.wikipedia.org/wiki/Numerical_differentiation) using [Numdifftools](https://pypi.python.org/pypi/Numdifftools) by Per A. Brodtkorb. Numdifftools conveniently wraps calls to AlgoPy so that both methods can be used interchangably in most situations. The numerical differentiation technique in Numdifftools is based on the MATLAB adaptive numerical method derived by John D'Errico.
 
 ### Other tools
 
