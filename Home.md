@@ -22,8 +22,19 @@ UncertaintyWrapper uses [AlgoPy](https://pypi.python.org/pypi/algopy) a Python A
 
 ### Numdifftools
 
-UncertaintyWrapper attempts to use AlgoPy to automatically calculate derivatives. If the underlying function can't be overloaded, for example if it is a C/C++ or FORTRAN library, then UncertaintyWrapper falls back on [numerical differentiation](https://en.wikipedia.org/wiki/Numerical_differentiation) using [Numdifftools](https://pypi.python.org/pypi/Numdifftools) by Per A. Brodtkorb. Numdifftools conveniently wraps calls to AlgoPy so that both methods can be used interchangably in most situations. The numerical differentiation technique in Numdifftools is based on the MATLAB adaptive numerical method derived by John D'Errico.
+UncertaintyWrapper attempts to use AlgoPy to automatically calculate derivatives. If the underlying function can't be overloaded, for example if it is a C/C++ or FORTRAN library, then UncertaintyWrapper falls back on [numerical differentiation](https://en.wikipedia.org/wiki/Numerical_differentiation) using [Numdifftools](https://pypi.python.org/pypi/Numdifftools) by Per A. Brodtkorb. Numdifftools conveniently wraps calls to AlgoPy so that both methods can be used interchangably in most situations. The numerical differentiation technique in Numdifftools is based on [adaptive numerical differentiation in MATLAB by John D'Errico](http://www.mathworks.com/matlabcentral/fileexchange/13490-adaptive-robust-numerical-differentiation). The [documentation for Numdifftools](http://numdifftools.readthedocs.org/en/latest/) is online and the [source is on GitHub](https://github.com/pbrod/numdifftools).
 
 ### Other tools
 
-There
+#### Numerical Differentiation
+
+* `scipy.misc.derivative`
+* [`statsmodels.tools.numdiff`](http://statsmodels.sourceforge.net/devel/_modules/statsmodels/tools/numdiff.html)
+
+#### Automatic Differentiation
+* Uncertainties
+* Tapenade
+* AUDi
+* Python AD
+* PyADOLC
+* PyCppAD
