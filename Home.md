@@ -6,7 +6,7 @@ Uncertainty of `f_i(x_j)` can be determined with the covariance matrix, `Sx_i,x_
 
     df * df = J * S * J.T
 
-where `J.T` is the transpose of `J`. The diagonals of `df * df` are the variance of each function and the square root of the variance is the standard deviation.
+where `J.T` is the transpose of `J`. The diagonals of `df * df` are the variance of each function and the square root of the variance is the standard deviation. For more detail see Wikipedia entry for [uncertainty propagation](https://en.wikipedia.org/wiki/Propagation_of_uncertainty#non_linear_combinations).
 
 # Jacobians and Derivatives
 
