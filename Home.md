@@ -49,8 +49,9 @@ There are many tools that provide either uncertainty propagation, derivatives or
 
 ## Numerical Differentiation
 
-* `scipy.misc.derivative`
+* [`scipy.misc.derivative`](http://docs.scipy.org/doc/scipy/reference/generated/scipy.misc.derivative.html)
 * [`statsmodels.tools.numdiff`](http://statsmodels.sourceforge.net/devel/_modules/statsmodels/tools/numdiff.html)
+* [`mpmath.calculus.optimization`](http://mpmath.org/) by [Fredrik Johansson](http://fredrikj.net/) 
 
 ## Automatic Differentiation
 
